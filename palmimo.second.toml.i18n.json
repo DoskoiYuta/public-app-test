@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "translations": {
+    "ja": {
+      "tags.music": "音楽",
+      "tags.demo": "デモ"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "translations": {
+    "en": {
+      "tags.ダンス": "Dance"
+    },
+    "ja": {
+      "tags.music": "音楽"
+    }
+  }
+}

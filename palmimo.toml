@@ -8,6 +8,10 @@ schema = 1
 name = "hello-test"
 description = "公開アプリサイトの検証用のアプリ。設定した値をログに出します。"
 
+# 公開アプリサイトと Portal の一覧に出るサムネイル（絵文字か画像の相対パス）とタグ。
+thumbnail = "💃"
+tags = ["ダンス", "Music"]
+
 # 起動コマンド。シェルは通さないので配列で書く。{param} は下の params の値に置き換わる。
 # Portal はこれをアプリのディレクトリで `uv run` 経由で実行する。
 command = ["python", "main.py", "--message", "{message}", "--repeat", "{repeat}"]
