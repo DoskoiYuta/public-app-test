@@ -5,7 +5,7 @@ schema = 1
 
 # アプリ名。英小文字・数字・ハイフン（先頭は英字、40 文字まで）。
 # 端末上の ID は「<入れた場所>.<name>」になる（GitHub なら owner 名、zip なら zip）。
-name = "hello-test-two"
+name = "hello-test-two-renamed"
 description = "公開アプリサイトの検証用のアプリ。設定した値をログに出します。"
 
 # 公開アプリサイトと Portal の一覧に出るサムネイル（絵文字か画像の相対パス）とタグ。
