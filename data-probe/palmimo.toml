@@ -1,0 +1,4 @@
+schema = 1
+name = "data-probe"
+description = "アプリごとの永続化領域を確かめるアプリ。起動のたびに PALMIMO_DATA_DIR へサンプルのファイルを書く。"
+command = ["python", "main.py"]
